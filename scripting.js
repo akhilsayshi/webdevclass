@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
   new Chart(ctx, {
     type: "line",
     data: {
-      labels: data.map(d => d.month),
+      labels: data.map(v => v.month),
       datasets: [
         {
           label: "Sales",
